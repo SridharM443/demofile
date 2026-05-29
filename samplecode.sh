@@ -1,1 +1,1 @@
-echo "This is main file"
+echo "This is a main file"
